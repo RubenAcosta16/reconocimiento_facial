@@ -1,0 +1,25 @@
+# Entornos virtuales y uv
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+.uv/
+
+# Imágenes y datos de entrenamiento / rostros locales
+caras_conocidas/
+*.jpg
+*.jpeg
+*.png
+
+# Archivos de sistema y editores (Linux / KDE / VS Code)
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
